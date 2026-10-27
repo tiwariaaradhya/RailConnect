@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RailConnect | Railway Reservation</title>
+
+    <!-- Google vFont -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span>🚆</span> RailConnect
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="trains.html">Trains</a></li>
+                <li><a href="#bookings">My Bookings</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Register</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="tagline">YOUR JOURNEY STARTS HERE</p>
+
+                <h1>
+                    Travel Smart.<br>
+                    Travel <span>Connected.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover trains, book your tickets and manage
+                    your railway journeys with RailConnect.
+                </p>
+
+                <a href="#search" class="primary-btn">
+                    Explore Trains →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Search Train Section -->
+        <section class="search-section" id="search">
+
+            <div class="section-heading">
+                <p class="tagline">PLAN YOUR JOURNEY</p>
+                <h2>Find Your Train</h2>
+                <p>Enter your journey details to find available trains.</p>
+            </div>
+
+            <form id="searchForm" class="search-form">
+
+                <div class="form-group">
+                    <label for="source">From</label>
+                    <input
+                        type="text"
+                        id="source"
+                        placeholder="Departure station"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="destination">To</label>
+                    <input
+                        type="text"
+                        id="destination"
+                        placeholder="Arrival station"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="journeyDate">Journey Date</label>
+                    <input
+                        type="date"
+                        id="journeyDate"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="search-btn">
+                    Search Trains
+                </button>
+
+            </form>
+
+            <div id="searchResults" class="search-results"></div>
+
+        </section>
+
+
+        <!-- Features Section -->
+        <section class="features">
+
+            <div class="section-heading">
+                <p class="tagline">WHY RAILCONNECT?</p>
+                <h2>Everything You Need</h2>
+            </div>
+
+            <div class="feature-container">
+
+                <div class="feature-card">
+                    <div class="feature-icon">🚆</div>
+                    <h3>Find Trains</h3>
+                    <p>Search available trains between stations.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎫</div>
+                    <h3>Easy Booking</h3>
+                    <p>Book your railway tickets conveniently.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>Manage Bookings</h3>
+                    <p>View and manage your booking history.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- My Bookings Section -->
+        <section class="bookings-section" id="bookings">
+
+            <div class="section-heading">
+                <p class="tagline">YOUR TRAVEL HISTORY</p>
+                <h2>My Bookings</h2>
+                <p>Keep track of your railway reservations.</p>
+            </div>
+
+            <a href="login.html" class="secondary-btn">
+                Login to View Bookings
+            </a>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+
+            <div class="section-heading">
+                <p class="tagline">ABOUT OUR PROJECT</p>
+                <h2>About RailConnect</h2>
+            </div>
+
+            <p class="about-description">
+                RailConnect is a Railway Reservation System designed
+                to simplify train searching, ticket booking and
+                reservation management. It uses HTML, CSS and
+                JavaScript for the frontend, FastAPI for the backend
+                and MySQL for database management.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <h3>🚆 RailConnect</h3>
+        <p>Making railway reservations simple and convenient.</p>
+        <p class="copyright">
+            © 2026 RailConnect. College Mini Project.
+        </p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>

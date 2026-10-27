@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Ticket | RailConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Rail<span>Connect</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="trains.html">Trains</a>
+            <a href="my-bookings.html">My Bookings</a>
+            <a href="login.html">Login</a>
+        </div>
+    </nav>
+
+    <main class="booking-container">
+
+        <div class="booking-card">
+
+            <h1>Book Your <span>Ticket</span></h1>
+            <p class="booking-subtitle">Complete your journey details below.</p>
+
+            <form id="bookingForm">
+
+                <div class="form-group">
+                    <label for="trainSelect">Select Train</label>
+                    <select id="trainSelect" required>
+                        <option value="">Loading trains...</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="journeyDate">Journey Date</label>
+                    <input type="date" id="journeyDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="seats">Number of Seats</label>
+                    <input
+                        type="number"
+                        id="seats"
+                        min="1"
+                        max="6"
+                        value="1"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="btn booking-submit">
+                    Confirm Booking
+                </button>
+
+                <p id="bookingMessage" class="auth-message"></p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 RailConnect. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/bookings.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | RailConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Rail<span>Connect</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="trains.html">Trains</a>
+            <a href="admin.html">Admin</a>
+        </div>
+    </nav>
+
+    <main class="admin-container">
+
+        <section class="admin-heading">
+            <h1>Admin <span>Dashboard</span></h1>
+            <p>Manage and monitor your railway reservation system.</p>
+        </section>
+
+        <section class="admin-stats">
+
+            <div class="admin-stat-card">
+                <h3>Total Trains</h3>
+                <p id="totalTrains">--</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3>Total Customers</h3>
+                <p id="totalCustomers">--</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3>Total Bookings</h3>
+                <p id="totalBookings">--</p>
+            </div>
+
+        </section>
+
+        <section class="admin-section">
+            <h2>Recent Bookings</h2>
+
+            <div class="admin-table-wrapper">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Customer ID</th>
+                            <th>Train ID</th>
+                            <th>Journey Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="adminBookings">
+                        <tr>
+                            <td colspan="5">Admin data will appear here.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 RailConnect. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>
